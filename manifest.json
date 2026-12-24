@@ -4,10 +4,10 @@
  "start_url": "./",
  "display": "browser",
  "background_color": "#f4efe6",
- "theme_color": "#b5651d",
+ "theme_color": "#10241c",
  "icons": [
-  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
-  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
-  {"src": "icons/rook.svg", "sizes": "any", "type": "image/svg+xml"}
+  {"src": "icons/knight-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icons/knight-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icons/knight.svg", "sizes": "any", "type": "image/svg+xml"}
  ]
 }

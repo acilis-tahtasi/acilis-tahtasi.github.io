@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#b5651d"/>
-  <g fill="#f4efe6">
-    <path d="M160 168V100h40v30h36v-30h40v30h36v-30h40v68z"/>
-    <rect x="150" y="164" width="212" height="38" rx="8"/>
-    <path d="M186 202h140l14 158H172z"/>
-    <rect x="150" y="352" width="212" height="38" rx="8"/>
-    <rect x="124" y="384" width="264" height="44" rx="10"/>
-  </g>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c953"/><stop offset="1" stop-color="#d1901a"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4a39"/><stop offset="1" stop-color="#10291f"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f7d63"/><stop offset="1" stop-color="#2c6049"/></linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="136" y1="0" x2="376" y2="0"><stop offset="0" stop-color="#e9dfc9"/><stop offset=".3" stop-color="#fffdf6"/><stop offset=".6" stop-color="#f3ead6"/><stop offset="1" stop-color="#b9a684"/></linearGradient>
+    <filter id="s" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="10" dy="14" stdDeviation="14" flood-color="#04100b" flood-opacity=".5"/></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#d)"/>
+  <path d="M0 0H256V256H0z" fill="url(#l)"/><path d="M256 256H512V512H256z" fill="url(#l)"/>
+  <path d="M256 0H512V256H256z" fill="url(#g)"/>
+  <g transform="translate(256 262) scale(1.08) translate(-256 -257)"><g filter="url(#s)"><rect x="162" y="352" width="200" height="40" rx="14" fill="#cdbd9b"/><path fill="url(#b)" d="M150 432Q136 432 136 418C136 400 146 390 164 384H352C370 390 380 400 380 418Q380 432 366 432zM176 370C176 312 236 290 246 240C220 262 196 262 178 280C164 296 140 296 130 276C122 260 130 246 142 230L176 172C182 150 192 134 206 122L204 82L244 106C320 106 366 176 366 270C366 312 356 342 348 370z"/></g>
+  <circle cx="214" cy="172" r="10" fill="#10291f"/></g>
 </svg>
